@@ -169,7 +169,7 @@ locals {
     }
 
     miru = {
-      description  = "Lightweight, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA"
+      description  = "Fast, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA"
       homepage_url = "https://miru.hononeko.app"
       topics = [
         "analytics",
