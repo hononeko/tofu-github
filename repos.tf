@@ -169,9 +169,26 @@ locals {
     }
 
     miru = {
-      description  = "Lightweight media server telemetry, live stream monitor, playback history tracker, and library stats engine (Kotlin/Ktor backend with Arrow-kt, SQLite & PostgreSQL support, and a future Svelte/Astro frontend)"
+      description  = "Lightweight, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA"
       homepage_url = "https://miru.hononeko.app"
-      topics       = ["kotlin", "ktor", "media-server", "plex", "self-hosted", "telemetry"]
+      topics = [
+        "analytics",
+        "docker",
+        "helm",
+        "homelab",
+        "jellyfin",
+        "kotlin",
+        "ktor",
+        "kubernetes",
+        "media-server",
+        "plex",
+        "prometheus",
+        "self-hosted",
+        "silo",
+        "sveltekit",
+        "tautulli-alternative",
+        "telemetry",
+      ]
     }
 
     qbit-gluetun-sync = {
