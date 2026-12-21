@@ -150,6 +150,13 @@ locals {
       }
     }
 
+    lldap-pocketid-sync = {
+      description          = "Event-driven PostgreSQL LISTEN/NOTIFY and webhook bridge triggering immediate Pocket ID v3 LDAP syncs on LLDAP changes"
+      topics               = ["go", "homelab", "kubernetes", "lldap", "pocket-id", "postgresql"]
+      template             = null
+      codeql_default_setup = false
+    }
+
     media-webhook-notifier = {
       description          = "Lightweight native Kotlin media webhook notifier with live Telegram progress cards"
       codeql_default_setup = false
