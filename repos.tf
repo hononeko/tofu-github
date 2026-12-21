@@ -155,6 +155,11 @@ locals {
       topics               = ["go", "homelab", "kubernetes", "lldap", "pocket-id", "postgresql"]
       template             = null
       codeql_default_setup = false
+      ruleset = {
+        status_checks        = local.image_checks
+        strict_status_checks = true
+        code_scanning        = local.codeql
+      }
     }
 
     media-webhook-notifier = {
