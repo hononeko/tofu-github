@@ -150,6 +150,13 @@ locals {
       }
     }
 
+    kuroha = {
+      description = "Private zero-trust Telegram-to-Antigravity ACP personal homelab AI agent with tiered approvals and cluster-tailored MCPs"
+      topics      = ["acp", "antigravity", "homelab", "kotlin", "ktor", "kubernetes", "mcp", "telegram"]
+      visibility  = "private"
+      template    = null
+    }
+
     lldap-pocketid-sync = {
       description          = "Event-driven PostgreSQL LISTEN/NOTIFY and webhook bridge triggering immediate Pocket ID v3 LDAP syncs on LLDAP changes"
       topics               = ["go", "homelab", "kubernetes", "lldap", "pocket-id", "postgresql"]
