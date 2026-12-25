@@ -210,6 +210,13 @@ locals {
       }
     }
 
+    relay-obsidian-sync = {
+      description = "Self-hosted, end-to-end encrypted real-time sync server and Obsidian plugin"
+      topics      = ["e2ee", "homelab", "kotlin", "ktor", "obsidian", "obsidian-plugin", "self-hosted", "sync", "typescript"]
+      visibility  = "private"
+      template    = null
+    }
+
     renovate-config = {
       description = "Shared Renovate configuration presets for the hononeko organization"
       template    = null
