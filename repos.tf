@@ -73,7 +73,7 @@ locals {
 
     doppel = {
       description          = "Manage multiple Git accounts per folder: commit identity, SSH auth and signing keys"
-      homepage_url         = "https://doppel.hononeko.app"
+      homepage_url         = "https://hononeko.app/doppel/"
       codeql_default_setup = false
       ruleset = {
         status_checks = [
@@ -133,7 +133,7 @@ locals {
 
     koshin = {
       description          = "Stateless, horizontally scalable Renovate CLI orchestrator (Kotlin/Ktor, NATS JetStream, Valkey)"
-      homepage_url         = "https://koshin.hononeko.app"
+      homepage_url         = "https://hononeko.app/koshin/"
       codeql_default_setup = false
       ruleset = {
         status_checks = [
@@ -189,7 +189,7 @@ locals {
 
     miru = {
       description  = "Fast, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA"
-      homepage_url = "https://miru.hononeko.app"
+      homepage_url = "https://hononeko.app/miru/"
       topics = [
         "analytics",
         "docker",
@@ -208,6 +208,13 @@ locals {
         "tautulli-alternative",
         "telemetry",
       ]
+    }
+
+    miru-demo = {
+      description  = "Live read-only demo stack, 5-server mock media suite, and edge proxy for Miru"
+      homepage_url = "https://demo.miru.hononeko.app"
+      topics       = ["bun", "demo", "docker", "homelab", "keda", "kubernetes", "miru"]
+      template     = null
     }
 
     qbit-gluetun-sync = {
@@ -247,7 +254,7 @@ locals {
 
     sshx = {
       description          = "Modern, responsive TUI SSH connection manager and OpenSSH config wizard built with Charm"
-      homepage_url         = "https://sshx.hononeko.app"
+      homepage_url         = "https://hononeko.app/sshx/"
       codeql_default_setup = false
       ruleset = {
         status_checks = [
