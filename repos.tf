@@ -304,6 +304,13 @@ locals {
         code_scanning = local.codeql
       }
     }
+
+    unraid-templates = {
+      description  = "Official Unraid Community Apps templates for Hononeko self-hosted applications (Miru)"
+      homepage_url = "https://hononeko.app/miru/"
+      topics       = ["homelab", "miru", "self-hosted", "unraid", "unraid-template"]
+      template     = null
+    }
   }
 }
 
